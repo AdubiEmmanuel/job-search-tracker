@@ -201,3 +201,7 @@ Columns: Date | Company | Role | Track | Link
 | 2026-11-28 | Overloop | Mid/Senior Django / Full-Stack Engineer (Europe or Africa based, Fully Remote) | SWE | https://www.itjobswatch.co.uk/jv/Overloop/Mid-Senior-Django-Full-Stack-engineer-Europe-or-Africa-based-Fully-remote-Job-London-UK-4xhtoz |
 | 2026-11-28 | Crypto Banter | Video Editor (Long Form) | Content | https://jobs.lever.co/crypto-banter/1e051d0d-25a0-4118-8ea2-9fc865e7be46 |
 | 2026-11-28 | CapsLock | AI Video Editor / Motion Designer | Content | https://builtinlondon.uk/job/ai-video-editor-motion-designer/9125837 |
+| 2026-11-30 | HeySummit | Full Stack Django Engineer (Remote) | SWE | https://weworkremotely.com/remote-jobs/heysummit-full-stack-django-engineer |
+| 2026-11-30 | Dentology | Full Stack Product Engineer (React/TypeScript/Next.js) | SWE | https://weworkremotely.com/listings/dentology-full-stack-product-engineer |
+| 2026-11-30 | Crowdfunder | Social Media Content Creator (Freelance, UK) | Content | https://crowdfunderltd.teamtailor.com/jobs/8260749-social-media-content-creator-freelance-uk |
+| 2026-11-30 | Epiphany Content | YouTube Video Editor (Remote, Retainer) | Content | https://www.twine.net/projects/b9igo0-video-editor-searching-video-editor-remote-job |
