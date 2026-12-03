@@ -205,3 +205,5 @@ Columns: Date | Company | Role | Track | Link
 | 2026-11-30 | Dentology | Full Stack Product Engineer (React/TypeScript/Next.js) | SWE | https://weworkremotely.com/listings/dentology-full-stack-product-engineer |
 | 2026-11-30 | Crowdfunder | Social Media Content Creator (Freelance, UK) | Content | https://crowdfunderltd.teamtailor.com/jobs/8260749-social-media-content-creator-freelance-uk |
 | 2026-11-30 | Epiphany Content | YouTube Video Editor (Remote, Retainer) | Content | https://www.twine.net/projects/b9igo0-video-editor-searching-video-editor-remote-job |
+| 2026-12-03 | Adfluent | DR Performance Video Editor (Remote, Freelance Retainer) | Content | https://sepia-single-9a5.notion.site/DR-editor-Job-Description-NL-3061a9c4197680e0bb4eda805abec677 |
+| 2026-12-03 | The Flex (Base360.ai) | Video Content Editor | Content | https://remotive.com/remote/jobs/design/video-editor-6016396 |
