@@ -207,3 +207,5 @@ Columns: Date | Company | Role | Track | Link
 | 2026-11-30 | Epiphany Content | YouTube Video Editor (Remote, Retainer) | Content | https://www.twine.net/projects/b9igo0-video-editor-searching-video-editor-remote-job |
 | 2026-12-03 | Adfluent | DR Performance Video Editor (Remote, Freelance Retainer) | Content | https://sepia-single-9a5.notion.site/DR-editor-Job-Description-NL-3061a9c4197680e0bb4eda805abec677 |
 | 2026-12-03 | The Flex (Base360.ai) | Video Content Editor | Content | https://remotive.com/remote/jobs/design/video-editor-6016396 |
+| 2026-12-05 | Junction | Product Engineer / Fullstack Engineer | SWE | https://www.workatastartup.com/jobs/87913 |
+| 2026-12-05 | Elavate | D2C Video Editor (Europe) | Content | https://www.netinfluencer.com/jobs/d2c-video-editor-europe-at-elavate/ |
