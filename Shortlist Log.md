@@ -209,3 +209,6 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-03 | The Flex (Base360.ai) | Video Content Editor | Content | https://remotive.com/remote/jobs/design/video-editor-6016396 |
 | 2026-12-05 | Junction | Product Engineer / Fullstack Engineer | SWE | https://www.workatastartup.com/jobs/87913 |
 | 2026-12-05 | Elavate | D2C Video Editor (Europe) | Content | https://www.netinfluencer.com/jobs/d2c-video-editor-europe-at-elavate/ |
+| 2026-12-06 | Much Better Adventures | Product Engineer (Full Stack) | SWE | https://apply.workable.com/muchbetteradventures/j/AF927C935F/ |
+| 2026-12-06 | TechRelays | Full-Stack Engineer (Python/FastAPI/React) | SWE | https://arc.dev/remote-jobs/j/tech-relays-software-engineer-lujf6pcnki |
+| 2026-12-06 | Soar With Us (Launch With Us) | Senior Digital Video Editor | Content | https://startup.jobs/senior-digital-video-editor-launch-with-us-soar-with-us-8384440 |
