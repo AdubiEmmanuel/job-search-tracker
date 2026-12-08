@@ -214,3 +214,4 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-06 | Soar With Us (Launch With Us) | Senior Digital Video Editor | Content | https://startup.jobs/senior-digital-video-editor-launch-with-us-soar-with-us-8384440 |
 | 2026-12-07 | ControlUp | Senior Full Stack Engineer (UK) | SWE | https://jobs.lever.co/controlup/32dd7ee5-2ced-46e9-b1aa-edf66d35bc92 |
 | 2026-12-07 | Firstup | Software Engineer, Fullstack (UK) | SWE | https://jobs.lever.co/firstup/ec51ee72-a369-4018-8a45-15a26b7e9309 |
+| 2026-12-08 | Minimal Viable Launch | Junior Full Stack Developer (Remote, UK Hours) | SWE | https://www.itjobboard.co.uk/job/16847854/junior-full-stack-developer-remote-uk-hours/ |
