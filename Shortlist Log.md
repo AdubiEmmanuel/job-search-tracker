@@ -217,3 +217,7 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-08 | Minimal Viable Launch | Junior Full Stack Developer (Remote, UK Hours) | SWE | https://www.itjobboard.co.uk/job/16847854/junior-full-stack-developer-remote-uk-hours/ |
 | 2026-12-09 | OnePlan | Senior Full Stack Developer (Python/Django/React) | SWE | https://app.welcometothejungle.com/jobs/6d7ZxQLS/company |
 | 2026-12-10 | Algomo | Senior Frontend Engineer | SWE | https://wellfound.com/jobs/2869407-senior-frontend-engineer |
+| 2026-12-11 | Dataiku | Fullstack Software Engineer - Core | SWE | https://job-boards.greenhouse.io/dataiku/jobs/5420295004 |
+| 2026-12-11 | Adaptify | AI Engineer | SWE | https://www.python.org/jobs/8013 |
+| 2026-12-11 | Monaco Solicitors | Social Content Creator & Producer | Content | https://www.netinfluencer.com/jobs/social-content-creator-producer-at-monaco-solicitors/ |
+| 2026-12-11 | List25 | YouTube Channel Manager | Content | https://remotive.com/remote/jobs/marketing/youtube-channel-manager-6135427 |
