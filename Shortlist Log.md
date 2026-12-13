@@ -221,3 +221,4 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-11 | Adaptify | AI Engineer | SWE | https://www.python.org/jobs/8013 |
 | 2026-12-11 | Monaco Solicitors | Social Content Creator & Producer | Content | https://www.netinfluencer.com/jobs/social-content-creator-producer-at-monaco-solicitors/ |
 | 2026-12-11 | List25 | YouTube Channel Manager | Content | https://remotive.com/remote/jobs/marketing/youtube-channel-manager-6135427 |
+| 2026-12-13 | smol | TikTok Content Creator (FT/PT) | Content | https://careers.smolproducts.com/jobs/6883765-tiktok-content-creator-ft-pt |
