@@ -223,3 +223,6 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-11 | List25 | YouTube Channel Manager | Content | https://remotive.com/remote/jobs/marketing/youtube-channel-manager-6135427 |
 | 2026-12-13 | smol | TikTok Content Creator (FT/PT) | Content | https://careers.smolproducts.com/jobs/6883765-tiktok-content-creator-ft-pt |
 | 2026-12-17 | RevenueCat | Senior Software Engineer, Product | SWE | https://jobs.ashbyhq.com/revenuecat/67f2b9e7-a6ee-48f5-a1e7-c448cfb22759 |
+| 2026-12-19 | GitLab | Backend Engineer (Python), AI Engineering: Agent Foundations | SWE | https://job-boards.greenhouse.io/gitlab/jobs/8704363002 |
+| 2026-12-19 | Prolific | Senior Product Engineer | SWE | https://job-boards.eu.greenhouse.io/prolific/jobs/5014960101 |
+| 2026-12-19 | WP Media (group.one) | Video Content Creator (SaaS) | Content | https://saasglobal.teamtailor.com/jobs/8102141-video-content-creator |
