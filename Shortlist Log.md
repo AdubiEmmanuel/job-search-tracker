@@ -226,3 +226,4 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-19 | GitLab | Backend Engineer (Python), AI Engineering: Agent Foundations | SWE | https://job-boards.greenhouse.io/gitlab/jobs/8704363002 |
 | 2026-12-19 | Prolific | Senior Product Engineer | SWE | https://job-boards.eu.greenhouse.io/prolific/jobs/5014960101 |
 | 2026-12-19 | WP Media (group.one) | Video Content Creator (SaaS) | Content | https://saasglobal.teamtailor.com/jobs/8102141-video-content-creator |
+| 2026-12-20 | Exclusive Networks | Software Engineer (Python/Next.js/React) | SWE | https://builtinlondon.uk/job/software-engineer/12076873 |
