@@ -227,3 +227,4 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-19 | Prolific | Senior Product Engineer | SWE | https://job-boards.eu.greenhouse.io/prolific/jobs/5014960101 |
 | 2026-12-19 | WP Media (group.one) | Video Content Creator (SaaS) | Content | https://saasglobal.teamtailor.com/jobs/8102141-video-content-creator |
 | 2026-12-20 | Exclusive Networks | Software Engineer (Python/Next.js/React) | SWE | https://builtinlondon.uk/job/software-engineer/12076873 |
+| 2026-12-21 | Single Grain LLC | Video Editor for Marketing School YouTube Channel | Content | https://jobs.gusto.com/postings/single-grain-llc-video-editor-for-marketing-school-youtube-channel-2ff2ab65-7d10-49dc-b273-8e1bf8dfa307 |
