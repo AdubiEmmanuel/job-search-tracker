@@ -228,3 +228,7 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-19 | WP Media (group.one) | Video Content Creator (SaaS) | Content | https://saasglobal.teamtailor.com/jobs/8102141-video-content-creator |
 | 2026-12-20 | Exclusive Networks | Software Engineer (Python/Next.js/React) | SWE | https://builtinlondon.uk/job/software-engineer/12076873 |
 | 2026-12-21 | Single Grain LLC | Video Editor for Marketing School YouTube Channel | Content | https://jobs.gusto.com/postings/single-grain-llc-video-editor-for-marketing-school-youtube-channel-2ff2ab65-7d10-49dc-b273-8e1bf8dfa307 |
+| 2026-12-24 | CircleCI | Software Engineer (Remote, UK) | SWE | https://builtin.com/job/software-engineer/9099501 |
+| 2026-12-24 | Safeguard Global | Software Engineer (Remote, UK) | SWE | https://builtinlondon.uk/job/software-engineer/9828374 |
+| 2026-12-24 | Canonical | Python Engineer (Remote, Worldwide) | SWE | https://canonical.com/careers/5143074/python-engineer-remote |
+| 2026-12-24 | Invertase | Software Engineer, Cloud Platforms (Python/Go/TypeScript) | SWE | https://job-boards.eu.greenhouse.io/invertase/jobs/4492720101 |
