@@ -232,3 +232,4 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-24 | Safeguard Global | Software Engineer (Remote, UK) | SWE | https://builtinlondon.uk/job/software-engineer/9828374 |
 | 2026-12-24 | Canonical | Python Engineer (Remote, Worldwide) | SWE | https://canonical.com/careers/5143074/python-engineer-remote |
 | 2026-12-24 | Invertase | Software Engineer, Cloud Platforms (Python/Go/TypeScript) | SWE | https://job-boards.eu.greenhouse.io/invertase/jobs/4492720101 |
+| 2026-12-25 | The Content Operators | YouTube Long-Form Editor (Freelance, Remote UK) | Content | https://www.twine.net/projects/b9tyu0-youtube-long-form-editor-freelance-remote-uk-video-editor-in-united-kingdom-job |
