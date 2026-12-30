@@ -235,3 +235,5 @@ Columns: Date | Company | Role | Track | Link
 | 2026-12-25 | The Content Operators | YouTube Long-Form Editor (Freelance, Remote UK) | Content | https://www.twine.net/projects/b9tyu0-youtube-long-form-editor-freelance-remote-uk-video-editor-in-united-kingdom-job |
 | 2026-12-26 | Reposit | Full Stack Engineer | SWE | https://app.welcometothejungle.com/jobs/S387icLy/company |
 | 2026-12-29 | Reach plc | Content Creator - Curiously & Hear Me Out | Content | https://jobs.smartrecruiters.com/ReachPlc/743999967724303-content-creator-curiously |
+| 2026-12-30 | uMed | Backend Engineer (Python/Django) | SWE | https://apply.workable.com/umed/jobs/view/AA181437C1 |
+| 2026-12-30 | Mind the Product | Freelance Short-Form Video Editor | Content | https://podnews.net/job/mind-the-product-/freelance-short-form-video-editor-2 |
